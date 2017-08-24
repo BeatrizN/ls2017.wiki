@@ -16,4 +16,4 @@
 #### III. Qual a função do utilitário ou comando rsync? 
 <pre>Copiar e sincronizar arquivos e diretórios remotamente.</pre>
 #### IV. Qual o comando para acompanhar as mudanças em um arquivo de texto, por exemplo, um arquivo de log?
-<pre>diff [OPÇÃO] ARQUIVOS</pre>
+<pre> tail -f "nome do arquivo".</pre>
