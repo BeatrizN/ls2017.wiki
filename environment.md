@@ -15,10 +15,13 @@
 * Eclipse [http://www.eclipse.org/home/index.php](http://www.eclipse.org/home/index.php)
 * IntelliSense [https://msdn.microsoft.com/pt-br/library/bb385682.aspx](https://msdn.microsoft.com/pt-br/library/bb385682.aspx)
 #### Swift
-* 
+* Xcode [https://developer.apple.com/xcode/](https://developer.apple.com/xcode/)
+* AppCode [https://www.jetbrains.com/objc/special/appcode/appcode.html?](https://www.jetbrains.com/objc/special/appcode/appcode.html?)
+* CodeRunner [https://coderunnerapp.com/](https://coderunnerapp.com/)
 #### (ii) cite ambientes integrados de desenvolvimento oferecidos como serviços na web (ou seja, são explorados por meio de um browser).  
 * Cloud9 [https://c9.io/](https://c9.io/)
-
+* Orion [https://orionhub.org/](https://orionhub.org/)
+* Codeanywhere [https://codeanywhere.com/](https://codeanywhere.com/)
 #### (iii) cite um framework, biblioteca ou ferramenta empregada para teste de unidade para cada uma das linguagens citadas acima, juntamente com o link para aquelas citadas.  
 * Java  
 * C#
