@@ -23,10 +23,10 @@
 * Orion [https://orionhub.org/](https://orionhub.org/)
 * Codeanywhere [https://codeanywhere.com/](https://codeanywhere.com/)
 #### (iii) cite um framework, biblioteca ou ferramenta empregada para teste de unidade para cada uma das linguagens citadas acima, juntamente com o link para aquelas citadas.  
-* Java  
-* C#
-* JavaScript
-* Swift
+* Java JUnit [http://junit.org/junit4/](http://junit.org/junit4/)
+* C# Microsoft Unit Test Basic Framework [https://msdn.microsoft.com/en-us/library/hh694602.aspx](https://msdn.microsoft.com/en-us/library/hh694602.aspx)
+* JavaScript QUnit [http://qunitjs.com/](http://qunitjs.com/)
+* Swift  XCTest [https://developer.apple.com/documentation/xctest](https://developer.apple.com/documentation/xctest)
 #### (iv) cite uma ferramenta para gerenciamento de pacotes (package manager) para cada uma das linguagens citadas acima, juntamente com o link correspondente.
 * Java  
 * C#
