@@ -1,4 +1,4 @@
-# Aula 4: 26/08/2017 Atividade Supervisionada
+# Aula 4: Atividade Supervisionada 26/08/2017
 
 #### (i) quais os principais ambientes de desenvolvimento  para as linguagens Java, C#, JavaScript e Swift (pelo menos três ambientes para cada uma das linguagens). Acrescente um link para o portal do ambiente citado, ou seja, teremos cerca de 12 links.  
 #### Java
@@ -23,12 +23,12 @@
 * Orion [https://orionhub.org/](https://orionhub.org/)
 * Codeanywhere [https://codeanywhere.com/](https://codeanywhere.com/)
 #### (iii) cite um framework, biblioteca ou ferramenta empregada para teste de unidade para cada uma das linguagens citadas acima, juntamente com o link para aquelas citadas.  
-* Java JUnit [http://junit.org/junit4/](http://junit.org/junit4/)
-* C# Microsoft Unit Test Basic Framework [https://msdn.microsoft.com/en-us/library/hh694602.aspx](https://msdn.microsoft.com/en-us/library/hh694602.aspx)
-* JavaScript QUnit [http://qunitjs.com/](http://qunitjs.com/)
-* Swift  XCTest [https://developer.apple.com/documentation/xctest](https://developer.apple.com/documentation/xctest)
+* **Java** JUnit [http://junit.org/junit4/](http://junit.org/junit4/)
+* **C#** Microsoft Unit Test Basic Framework [https://msdn.microsoft.com/en-us/library/hh694602.aspx](https://msdn.microsoft.com/en-us/library/hh694602.aspx)
+* **JavaScript** QUnit [http://qunitjs.com/](http://qunitjs.com/)
+* **Swift** XCTest [https://developer.apple.com/documentation/xctest](https://developer.apple.com/documentation/xctest)
 #### (iv) cite uma ferramenta para gerenciamento de pacotes (package manager) para cada uma das linguagens citadas acima, juntamente com o link correspondente.
-* Java  
-* C#
-* JavaScript
-* Swift
+* **Java** Maven [https://maven.apache.org/](https://maven.apache.org/)
+* **C#** Nuget [https://www.nuget.org/](https://www.nuget.org/)
+* **JavaScript** npm [https://www.npmjs.com/](https://www.npmjs.com/)/
+* **Swift** Swift Package Manager [https://swift.org/package-manager/](https://swift.org/package-manager/)
