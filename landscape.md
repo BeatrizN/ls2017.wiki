@@ -11,7 +11,11 @@ MongoDB é um dos mais populares de banco de dados. E disparado o mais famoso No
 
 * Google Registry  
 É uma ferramenta que oferece e registra domínios de páginas e aplicações web.
+
 * Apache brooklyn  
+Modelagem Blueprints descreve seu aplicativo, armazenado como arquivos de texto no controle de versão
+Componha as dezenas de componentes suportados ou seus próprios componentes usando bash, Java, Chef...  
+Implanta componentes configurados e integrados em várias máquinas automaticamente. Gerenciar e monitorar as métricas da aplicação chave; Escala para atender a demanda; Reinicia e substitui componentes com falha.  
 
 * CoreDNS  
   
