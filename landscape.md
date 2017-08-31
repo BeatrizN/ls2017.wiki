@@ -6,6 +6,27 @@ Responder as questões abaixo, com base no diagrama https://github.com/cncf/land
 2 (GitHub e Travis) 
 #### (c) selecione 10 produtos/serviços que você NÃO conhece e ambiente-se com o que eles oferecem, escreva um resumo de um parágrafo para cada um dos 10 desconhecidos;  
 
+* MongoDB  
+MongoDB é um dos mais populares de banco de dados. E disparado o mais famoso NoSQL no mercado. O mesmo é open-source e escrito em C ++. MongoDB é um banco de dados orientado a documentos que armazena dados em documentos JSON com esquema dinâmico. Isso significa que você pode armazenar seus registros sem se preocupar com a estrutura de dados, como o número de campos ou tipos de campos para armazenar valores. Os documentos do MongoDB são semelhantes aos objetos JSON. MongoDB é um banco de dados multi-plataforma NoSQL.  
+
+* Google Registry  
+É uma ferramenta que oferece e registra domínios de páginas e aplicações web.
+* Apache brooklyn  
+
+* CoreDNS  
+  
+* Romana  
+ 
+* Ansible  
+
+* Jenkins  
+ 
+* Oracle cloud  
+
+* docker  
+
+* rocana  
+
 #### (d) crie na wiki de resposta uma entrada para cada tópico “maior”, ou seja, um para App Definition & Development, um para Orchestration & Management e assim por diante;  
 * App Definition & Development
 * Orchestration & Management
@@ -96,4 +117,4 @@ Responder as questões abaixo, com base no diagrama https://github.com/cncf/land
       ZIPKIN
 
 # Atividade Supervisionada
-A figura (landscape), tema da aula, apresenta conjunto significativo de produtos e serviços. Escreva um texto explicando porque você teria interesse, ou não, em conhecer boa parte dos produtos e serviços contidos na figura. *******Redação
+A figura (landscape), tema da aula, apresenta conjunto significativo de produtos e serviços. Escreva um texto explicando porque você teria interesse, ou não, em conhecer boa parte dos produtos e serviços contidos na figura. **Redação
