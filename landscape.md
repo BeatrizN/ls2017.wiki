@@ -43,8 +43,57 @@ Responder as questões abaixo, com base no diagrama https://github.com/cncf/land
   - Monitoring
   - Logging
   - Tracing
-#### (f) para cada uma das subdivisões identificadas acima, ou tópico “maior” quando este não possuir subdivisão, identifique um produto/serviço que seria o que você selecionaria para um dado projeto que você tem em mente (crie em sua mente um projeto de desenvolvimento de software caso não já possua um);
-
+#### (f) para cada uma das subdivisões identificadas acima, ou tópico “maior” quando este não possuir subdivisão, identifique um produto/serviço que seria o que você selecionaria para um dado projeto que você tem em mente (crie em sua mente um projeto de desenvolvimento de software caso não já possua um);  
+* App Definition & Development
+  - Database & Data Warehouse  
+      MongoDB
+  - Streaming  
+      HERON
+  - SCM  
+      Bitbucket
+  - Registry Services  
+      Google Registry
+  - Application Definition  
+      Apache brooklyn
+* Orchestration & Management
+  - Scheduling & Orchestration  
+      Nomad
+  - Coordination & Service Discovery  
+      CoreDNS
+  - Service Management  
+      Hystrix
+* Runtime
+  - Cloud-Native Storage  
+      MINIO
+  - Container Runtime  
+      cri-o
+  - Cloud-Native Network  
+      Romana
+* Provisioning
+  - Bare Metal  
+      Scaleway
+  - Infr. Automation  
+      Infrakit
+  - Host Management / Tooling  
+      Ansible
+  - CI / CD  
+      Jenkins
+  - CI / CD Security  
+      Twistlock
+* Public Cloud  
+      Oracle cloud
+* Platforms
+  - PaaS / Container Service  
+      docker
+  - Serverless / Event-based  
+      PubNub BLOCKS
+* Observabilit & Analysis
+  - Monitoring  
+      rocana
+  - Logging  
+      Loom Systems
+  - Tracing  
+      ZIPKIN
 
 # Atividade Supervisionada
 A figura (landscape), tema da aula, apresenta conjunto significativo de produtos e serviços. Escreva um texto explicando porque você teria interesse, ou não, em conhecer boa parte dos produtos e serviços contidos na figura. *******Redação
