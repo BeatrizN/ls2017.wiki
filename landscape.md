@@ -128,4 +128,4 @@ Zipkin é um sistema de rastreamento distribuído. Isso ajuda a reunir dados de 
 # Atividade Supervisionada
 A figura (landscape), tema da aula, apresenta conjunto significativo de produtos e serviços. Escreva um texto explicando porque você teria interesse, ou não, em conhecer boa parte dos produtos e serviços contidos na figura.  
   
-Por categorizar muitos dos produtos e serviços no espaço nativo da nuvem, a figura apresenta várias opções para a escolha os produtos que mais se adequem com a aplicação a ser desenvolvida. Tenho interesse em  conhecer boa parte desses produtos pois isso facilitará as tomadas de decisões pelas tecnologias e ferramentas seriam mais viáveis para o desenvolvimento de uma aplicação.
+Por categorizar muitos dos produtos e serviços no espaço nativo da nuvem, a figura apresenta várias opções para a escolha de produtos que mais se adequem com a aplicação a ser desenvolvida. Tenho interesse em conhecer boa parte desses produtos pois isso facilitará as tomadas de decisões para o uso de tecnologias e ferramentas mais viáveis para o desenvolvimento de uma aplicação.
