@@ -17,8 +17,8 @@ Modelagem Blueprints descreve seu aplicativo, armazenado como arquivos de texto 
 Componha as dezenas de componentes suportados ou seus próprios componentes usando bash, Java, Chef...  
 Implanta componentes configurados e integrados em várias máquinas automaticamente. Gerenciar e monitorar as métricas da aplicação chave; Escala para atender a demanda; Reinicia e substitui componentes com falha.  
 
-* CoreDNS  
-  
+* Hystrix  
+  O Hystrix implementa o padrão Circuit Breaker, que de forma bem rápida é um failover para chamadas entre micro serviços, ou seja, caso um micro serviço estiver fora do ar um método de fallback é chamado e aquela enxurrada de falhas é evitada.
 * Romana  
  A Romana é uma nova solução de rede definida por software (SDN) especificamente projetada para o estilo arquitetônico do Cloud Native. O resultado desse foco é que as redes em nuvem da Romana são menos dispendiosas para serem construídas, mais fáceis de operar e oferecer maior desempenho que as redes de nuvem criadas usando projetos SDN alternativos.  
 
@@ -33,7 +33,7 @@ Serviço integrado para monitoramento, gerenciamento e análise na nuvem projeta
 
 * docker  
 Docker é uma plataforma Open Source escrito em Go, que facilita a criação e administração de ambientes isolados. Possibilita o empacotamento de uma aplicação ou ambiente inteiro dentro de um container, e a partir desse momento o ambiente inteiro torna-se portável para qualquer outro Host que contenha o Docker instalado.
-* Zipkin 
+* ZIPKIN  
 Zipkin é um sistema de rastreamento distribuído. Isso ajuda a reunir dados de tempo necessários para solucionar problemas de latência em arquiteturas de microserviços. Ele gerencia tanto a coleção quanto a pesquisa desses dados. O design da Zipkin é baseado no papel do Google Dapper.  
 
 #### (d) crie na wiki de resposta uma entrada para cada tópico “maior”, ou seja, um para App Definition & Development, um para Orchestration & Management e assim por diante;  
