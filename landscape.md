@@ -20,16 +20,21 @@ Implanta componentes configurados e integrados em várias máquinas automaticame
 * CoreDNS  
   
 * Romana  
- 
+ A Romana é uma nova solução de rede definida por software (SDN) especificamente projetada para o estilo arquitetônico do Cloud Native. O resultado desse foco é que as redes em nuvem da Romana são menos dispendiosas para serem construídas, mais fáceis de operar e oferecer maior desempenho que as redes de nuvem criadas usando projetos SDN alternativos.  
+
 * Ansible  
+A biblioteca Ansible de módulos de suporte à nuvem facilita a provisão de instâncias, redes e infraestrutura de nuvem completa. O mesmo idioma de Playbook simples é usado para implantação de aplicativos e automação de virtualização on-prem, também prevê sua infra-estrutura e aplica a configuração correta para ela. Ansible garante que as implantações em nuvem funcionem perfeitamente em nuvem pública, privada ou híbrida com a mesma facilidade possível para criar um único sistema.
 
 * Jenkins  
- 
+ O Jenkins é uma ferramenta multiplataforma Open Source voltada para a integração contínua, baseada no projeto Hudson. Basicamente o Jenkins funciona como um servidor de integração continua onde é possível programar Jobs para diversos projetos, inclusive sendo possível criar integrações entre esses Jobs. 
+
 * Oracle cloud  
+Serviço integrado para monitoramento, gerenciamento e análise na nuvem projetado para ajudar a aumentar a estabilidade da TI, evitar falhas de aplicativos, aumentar a agilidade das DevOps e reforçar a segurança em todo o seu portfólio de aplicativos e infraestrutura.
 
 * docker  
-
-* rocana  
+Docker é uma plataforma Open Source escrito em Go, que facilita a criação e administração de ambientes isolados. Possibilita o empacotamento de uma aplicação ou ambiente inteiro dentro de um container, e a partir desse momento o ambiente inteiro torna-se portável para qualquer outro Host que contenha o Docker instalado.
+* Zipkin 
+Zipkin é um sistema de rastreamento distribuído. Isso ajuda a reunir dados de tempo necessários para solucionar problemas de latência em arquiteturas de microserviços. Ele gerencia tanto a coleção quanto a pesquisa desses dados. O design da Zipkin é baseado no papel do Google Dapper.  
 
 #### (d) crie na wiki de resposta uma entrada para cada tópico “maior”, ou seja, um para App Definition & Development, um para Orchestration & Management e assim por diante;  
 * App Definition & Development
@@ -121,4 +126,6 @@ Implanta componentes configurados e integrados em várias máquinas automaticame
       ZIPKIN
 
 # Atividade Supervisionada
-A figura (landscape), tema da aula, apresenta conjunto significativo de produtos e serviços. Escreva um texto explicando porque você teria interesse, ou não, em conhecer boa parte dos produtos e serviços contidos na figura. **Redação
+A figura (landscape), tema da aula, apresenta conjunto significativo de produtos e serviços. Escreva um texto explicando porque você teria interesse, ou não, em conhecer boa parte dos produtos e serviços contidos na figura.  
+  
+Por categorizar muitos dos produtos e serviços no espaço nativo da nuvem a figura apresenta várias opções para a se escolher os produtos que mais se adequem com a aplicação a ser desenvolvida. Tenho interesse em  conhecer boa parte desses produtos pois isso facilitará as tomadas de decisões pelas tecnologias e ferramentas seriam mais viáveis para o desenvolvimento de uma aplicação.
