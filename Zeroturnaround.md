@@ -41,11 +41,11 @@ A empresa Zeroturnaround oferece um conjunto de relatórios de interesse de enge
   
 **VisualVM** - É uma ferramenta que integra várias outras ferramentas de linha de comando da JDK(jconsole, jinfo, jstack…) já existentes. Com ele é possível monitorar e analisar suas aplicações Java através de relatórios e gráficos em tempo real.  
   
-**New Relic** -  --- Java Mission Control
+**New Relic** - É uma ferramenta de monitoramento de produtividade, O New Relic APM fornece métricas de desempenho detalhadas para cada aspecto do ambiente, em tempo real. 
   
-19  PostgreSQL    
-MySQL  
-20  Oracle DB
+**PostgreSQL** - É um sistema de gerenciamento de banco de dados objeto-relacional (SGBDOR) baseado no POSTGRES Versão 4.2 desenvolvido pelo Departamento de Ciência da Computação da Universidade da Califórnia em Berkeley. O POSTGRES foi pioneiro em vários conceitos que somente se tornaram disponíveis muito mais tarde em alguns sistemas de banco de dados comerciais.  
+  
+**Go** - É uma linguagem de programação criada pela Google e lançada em código livre em novembro de 2009. É uma linguagem compilada e focada em produtividade e programação concorrente.
   
 **(c) agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?**  
 
