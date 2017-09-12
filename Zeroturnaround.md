@@ -35,23 +35,23 @@ A empresa Zeroturnaround oferece um conjunto de relatórios de interesse de enge
   
 **Gradle** - É uma ferramenta de construção (assim como o Maven) ajuda as equipes a criar, automatizar e oferecer melhores softwares, mais rápidos. A versatilidade do Gradle permite que possamos escreva em Java, C ++, Python ou em outras linguagens, permite implantação em qualquer plataforma, monorepo ou multi-repo.  
   
-**Jetty88 - É um servidor HTTP e Servlet Container 100% escrito em Java. É o grande concorrente do Tomcat que ficou famoso por ter sido utilizado como o servlet container do JBoss antigamente. A grande vantagem do Jetty com relação ao Tomcat é a sua fácil configuração.  15
+**Jetty** - É um servidor HTTP e Servlet Container 100% escrito em Java. É o grande concorrente do Tomcat que ficou famoso por ter sido utilizado como o servlet container do JBoss antigamente. A grande vantagem do Jetty com relação ao Tomcat é a sua fácil configuração.  
   
-**Spring MVC** - É um framework que ajuda no desenvolvimento de aplicações web. Com ele nós conseguimos construir aplicações web robustas e flexíveis.
-Ele já tem todas as funcionalidades que precisamos para atender as requisições HTTP, delegar responsabilidades de processamento de dados para outros componentes e preparar a resposta que precisa ser dada. É uma excelente implementação do padrão MVC.
+**Spring MVC** - É um framework que ajuda no desenvolvimento de aplicações web. Com ele nós conseguimos construir aplicações web robustas e flexíveis. Ele já tem todas as funcionalidades que precisamos para atender as requisições HTTP, delegar responsabilidades de processamento de dados para outros componentes e preparar a resposta que precisa ser dada. É uma excelente implementação do padrão MVC.  
+  
+**VisualVM** - É uma ferramenta que integra várias outras ferramentas de linha de comando da JDK(jconsole, jinfo, jstack…) já existentes. Com ele é possível monitorar e analisar suas aplicações Java através de relatórios e gráficos em tempo real.  
+  
+18  Which APMs new relic   --- Java Mission Control
+  
+19  PostgreSQL    
+MySQL  
+20  Oracle DB
   
 **(c) agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?**  
 
 
 Evita perder tempo
-
-
 aumenta a produtividade
-
-
 Nuvem - equipes longe e trabalhando em qualquer lugar
-
 Gerenciar equipes
-
 escalabilidade
-
