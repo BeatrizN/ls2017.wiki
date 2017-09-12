@@ -3,7 +3,7 @@
 A empresa Zeroturnaround oferece um conjunto de relatórios de interesse de engenheiros de software. Um deles é o Java Tools and Technologies 2016, disponível a partir do link fornecido. Adicionalmente, há um conjunto de “finalistas” de tecnologias para premiação agora em 2017 em andamento (aqui). Ambos os links fornecem um conjunto de tecnologias adicionais àquele do “landscape” (aula anterior). Tendo em vista ambos os links fornecidos, em wiki própria, responda as seguintes questões: 
 
 **(a) quantas tecnologias são referenciadas nos dois documentos;**  
-48 Tecnologias.  
+85 Tecnologias.  
 
 **(b) ambiente-se com as tecnologias citadas (o que fazem? qual a finalidade? quando é sugerido o uso delas? escreva um parágrafo para responder essas questões para pelo menos 20 tecnologias);**  
 
@@ -25,6 +25,33 @@ A empresa Zeroturnaround oferece um conjunto de relatórios de interesse de enge
   
 **Prometheus** - É um kit de ferramentas de monitoramento e alerta de sistemas abertos originalmente criado no SoundCloud. Agora é um projeto autônomo de código aberto e mantido de forma independente de qualquer empresa. Para enfatizar isso e esclarecer a estrutura de governança do projeto, Prometheus se juntou à Cloud Native Computing Foundation em 2016 como o segundo projeto hospedado após Kubernetes.  
   
+**OverOps** - É uma ferramenta de monitoramento de código, o OverOps detecta quando o código de produção quebra e entrega equipes o código-fonte e o estado variável que o causou.  
   
+**Apache Mesos** - Ele abstrai a CPU, a memória, o armazenamento e outros recursos de computação longe das máquinas (físicas ou virtuais), permitindo que sistemas tolerantes a falhas e distribuídos elásticos sejam facilmente construídos e executados de forma eficaz. O Apache Mesos abstrai a CPU, a memória, o armazenamento e outros recursos de computação longe das máquinas (físicas ou virtuais), permitindo que sistemas tolerantes a falhas e distribuídos elásticos sejam facilmente construídos e executados de forma eficaz.  
+  
+**Kubernetes** - É  um sistema de código aberto para automatizar implantação, dimensionamento e gerenciamento de aplicativos contêineres. Ele agrupa recipientes que compõem um aplicativo em unidades lógicas para fácil gerenciamento e descoberta. A Kubernetes pode escalar a execução de bilhões de contêineres por semana sem aumentar sua equipe de operações.  
+  
+**OpenShift.io** - É uma ferramenta que oferece uma abordagem integrada para o DevOps, incluindo todas as ferramentas que uma equipe precisa analisar, planejar, criar e implantar serviços. O OpenShift.io também possui novos recursos que fornecem um ambiente de contêiner de Linux com um clique para desenvolvedores e um sistema de aprendizado de máquina que ajuda os desenvolvedores a tomar melhores decisões. OpenShift.io é Open Source.  
+  
+**Gradle** - É uma ferramenta de construção (assim como o Maven) ajuda as equipes a criar, automatizar e oferecer melhores softwares, mais rápidos. A versatilidade do Gradle permite que possamos escreva em Java, C ++, Python ou em outras linguagens, permite implantação em qualquer plataforma, monorepo ou multi-repo.  
+  
+**Jetty88 - É um servidor HTTP e Servlet Container 100% escrito em Java. É o grande concorrente do Tomcat que ficou famoso por ter sido utilizado como o servlet container do JBoss antigamente. A grande vantagem do Jetty com relação ao Tomcat é a sua fácil configuração.  15
+  
+**Spring MVC** - É um framework que ajuda no desenvolvimento de aplicações web. Com ele nós conseguimos construir aplicações web robustas e flexíveis.
+Ele já tem todas as funcionalidades que precisamos para atender as requisições HTTP, delegar responsabilidades de processamento de dados para outros componentes e preparar a resposta que precisa ser dada. É uma excelente implementação do padrão MVC.
   
 **(c) agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?**  
+
+
+Evita perder tempo
+
+
+aumenta a produtividade
+
+
+Nuvem - equipes longe e trabalhando em qualquer lugar
+
+Gerenciar equipes
+
+escalabilidade
+
