@@ -41,7 +41,7 @@ A empresa Zeroturnaround oferece um conjunto de relatórios de interesse de enge
   
 **VisualVM** - É uma ferramenta que integra várias outras ferramentas de linha de comando da JDK(jconsole, jinfo, jstack…) já existentes. Com ele é possível monitorar e analisar suas aplicações Java através de relatórios e gráficos em tempo real.  
   
-18  Which APMs new relic   --- Java Mission Control
+**New Relic** -  --- Java Mission Control
   
 19  PostgreSQL    
 MySQL  
