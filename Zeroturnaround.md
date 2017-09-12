@@ -47,11 +47,6 @@ A empresa Zeroturnaround oferece um conjunto de relatórios de interesse de enge
   
 **Go** - É uma linguagem de programação criada pela Google e lançada em código livre em novembro de 2009. É uma linguagem compilada e focada em produtividade e programação concorrente.
   
-**(c) agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?**  
+**(c) Agora que já conhece provavelmente tecnologias antes “inexistentes”, escreva um parágrafo para responder a seguinte pergunta: Por que você usaria algumas das “novas” tecnologias?**  
 
-
-Evita perder tempo
-aumenta a produtividade
-Nuvem - equipes longe e trabalhando em qualquer lugar
-Gerenciar equipes
-escalabilidade
+Usaria algumas dessas "novas" tecnologias para melhorar o desenvolvimento do software, pois como algumas delas faz o monitoramento do código isso evita que o desenvolvedor perca de tempo, e assim aumentar a produtividade. Como algumas trabalham com o desenvolvimento em nuvem possibilita gerenciar as equipes que trabalham no desenvolvimento do software e também trabalhar com mais facilidade a integração do software. 
