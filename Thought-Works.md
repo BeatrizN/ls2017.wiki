@@ -1,0 +1,8 @@
+# Aula 7: 13/09/2017
+
+Uma empresa “badalada” no mundo de desenvolvimento de software é a ThoughtWorks. Ela produz um “radar tecnológico” com indicações e orientações sobre tecnologias atualmente empregadas para produção de software. O radar tecnológico produzido pode ser acessado por aqui. As tecnologias são divididas em quatro grupos: técnicas, ferramentas, linguagens/frameworks e plataformas. Para cada um destes grupos há uma subdivisão das sugestões em:  
+(a) adote (faça uso); (b) experimente; (c) avalie e (d) evite.  
+Ou seja, “consumir” o radar tecnológico da ThoughtWorks também é um exercício valioso de aprendizado se você “passar” pelas tecnologias, ler as observações, consultar portais para obter informações adicionais sobre um tópico que não esteja tão claro após um primeiro contato e, naturalmente, conhecer as tecnologias sugeridas. Esse é exatamente o objetivo do presente trabalho. Para isso:  
+(a)  não será necessário contar, pois já estão enumeradas as 104 tecnologias citadas, mas a sugestão é ler o texto correspondente a cada uma delas (simplesmente leia, se não entender o tópico então anote o número correspondente);  
+(b) registre todos os números correspondentes aos tópicos que uma primeira leitura não foi suficiente para esclarecer;  
+(c) faça uma busca adicional na internet para tentar compreender os tópicos “obscuros” e, dessa forma, reduzir o tamanho da lista dos tópicos “não compreendidos”. Escreva em wiki específica os números dos tópicos que restaram.
