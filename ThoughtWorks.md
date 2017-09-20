@@ -6,7 +6,10 @@ Ou seja, “consumir” o radar tecnológico da ThoughtWorks também é um exerc
 (a)  não será necessário contar, pois já estão enumeradas as 104 tecnologias citadas, mas a sugestão é ler o texto correspondente a cada uma delas (simplesmente leia, se não entender o tópico então anote o número correspondente);  
 (b) registre todos os números correspondentes aos tópicos que uma primeira leitura não foi suficiente para esclarecer;  
 (c) faça uma busca adicional na internet para tentar compreender os tópicos “obscuros” e, dessa forma, reduzir o tamanho da lista dos tópicos “não compreendidos”. Escreva em wiki específica os números dos tópicos que restaram.  
-<pre> #### Não Compreendidos:  
-12. Conversationally aware APIs  
   
-</pre>
+
+**Não Compreendidos:**  
+12. Conversationally aware APIs  
+15. Platform engineering product teams  
+19. Anemic REST
+23. Spec-based codegen
