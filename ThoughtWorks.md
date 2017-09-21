@@ -11,5 +11,20 @@ Ou seja, “consumir” o radar tecnológico da ThoughtWorks também é um exerc
 **Não Compreendidos:**  
 12. Conversationally aware APIs  
 15. Platform engineering product teams  
-19. Anemic REST
-23. Spec-based codegen
+19. Anemic REST  
+23. Spec-based codegen  
+  -----------------  
+18. A single CI instance for all teams ----
+20. Big Data envy ----
+
+
+24. HSTS
+25. Linux Security Modules
+27. Auth0   ---
+29. AWS Lambda
+30. OpenTracingnew *********
+43. Keycloaknew
+44. Mesosphere DCOS
+47. OpenVR
+50. Voice platformsnew
+52. wit.ai-----
