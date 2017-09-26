@@ -25,6 +25,18 @@ Ou seja, “consumir” o radar tecnológico da ThoughtWorks também é um exerc
 47. OpenVR  
 50. Voice platformsnew  
 52. wit.ai   
+56. Grafana  
+57. Airflow  
+60. HashiCorp Vault  
+67. Android-x86
+70. Clojure.spec  
+73. Spacemacs  
+77. Yarn  
+80. ReactiveX  
+81. Redux
+83. Elixir  
+92. DeepLearning.scala  
+93. ECMAScript 2017  
   
 **Não Compreendidos após pesquisa:**  
 15. Platform engineering product teams  
@@ -32,3 +44,6 @@ Ou seja, “consumir” o radar tecnológico da ThoughtWorks também é um exerc
 25. Linux Security Modules  
 30. OpenTracingnew  
 44. Mesosphere DCOS  
+56. Grafana  
+60. HashiCorp Vault  
+81. Redux  
