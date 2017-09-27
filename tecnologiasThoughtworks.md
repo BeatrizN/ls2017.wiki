@@ -3,13 +3,10 @@
 O radar tecnológico da ThoughtWorks continua como assunto dessa aula. A lista de tecnologias “obscuras”, “não compreendidas”, provavelmente contém alguns itens. O objetivo agora é dar uma oportunidade adicional para esclarecer o que ainda não foi adequadamente compreendido. Crie uma wiki própria, denominada “tecnologiasThoughtworks” na qual você deverá colocar as tecnologias que restaram na lista de tecnologias ainda desconhecidas (ou “obscuras”) e um parágrafo, pelo menos, para cada uma delas. Não esqueça de acrescentar o link para a tecnologia em questão ou portal relevante sobre o assunto.  
 
 **15. Platform engineering product teams**   
-  
-  
-**24. HSTS**  
-  
+A técnica de equipes de produtos de engenharia de plataforma facilita o gerenciamento de pilha completa de aplicativos e operações ao trabalhar com equipes que operam em plataformas internas, enfatiza ferramentas de autoatendimento e suporte de API.  
   
 **25. Linux Security Modules**  
-É uma estrutura de Módulo de Segurança do Linux que fornece um mecanismo para várias verificações de segurança para serem enganchadas por novas extensões de kernel. O nome "módulo" é um pouco de um nome incorreto, uma vez que essas extensões não são realmente módulos de kernel carregáveis.  
+É uma estrutura de Módulo de Segurança do Linux (LSM) que fornece um mecanismo para várias verificações de segurança para serem enganchadas por novas extensões de kernel. LSM possibilita a criação de novas extensões para fornecer mudanças específicas na operação do sistema.   
   
 **30. OpenTracingnew**  
 Possibilita o rastreamento em vários serviço, e dessa forma facilita o monitoramento de atividades e transações fluxo de trabalho. Pode ser implementado em Go, JavaScript, Java, Python, Objective-C, C #, C ++, Ruby e PHP, entre outras. "Ao nível mais alto, um rasto conta a história de uma transação ou fluxo de trabalho à medida que se propaga através de um sistema (potencialmente distribuído). No OpenTracing, um rastreio é um gráfico acíclico direcionado (DAG) de "spans": nomeado, operações cronometradas que representam um segmento contíguo de trabalho nesse rastreamento." [http://opentracing.io/documentation/](http://opentracing.io/documentation/)  
