@@ -14,7 +14,7 @@ Sim. Code Smells = 184
 Teste de unidade 2322  
   
 **Há muito código duplicado?**  
-Há 1433 linhas de código duplicado. É uma quantidade considerável, mas levando em consideração a quantidade total de linhas de código desse software a duplicidade está em apenas 2,18% projeto.
+Há 1433 linhas de código duplicado. É uma quantidade considerável, mas levando em consideração a quantidade total de linhas de código desse software a duplicidade está em apenas 2,18% do projeto.
   
 **Localize alguma duplicidade e verifique o que poderia ser feito para eliminar essa duplicidade.**  
 <pre>  
