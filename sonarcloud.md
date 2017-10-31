@@ -36,7 +36,9 @@ Há 1433 linhas de código duplicado. É uma quantidade considerável, mas levan
     return result;  
   }  
   
-Para eliminar essa duplicidade, esse método poderia ter sido armazenado em uma biblioteca em quando fosse necessário a utilização desse método bastaria invoca-lo, sem a necessidade de repetir código.  
+Para eliminar essa duplicidade, esse método poderia ter sido armazenado em uma biblioteca 
+em quando fosse necessário a utilização desse método bastaria invoca-lo, sem a necessidade 
+de repetir código.  
 </pre>
 **Qual a classe testada que possui o maior percentual de cobertura mas que é menor que 100%?**  
 É a classe BaseTreeVisitor.java com 99.5% de cobertura.
