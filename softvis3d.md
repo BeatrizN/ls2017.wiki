@@ -3,6 +3,8 @@
 Quanto maior o software a ser “compreendido”, maior a necessidade por ferramentas que possam facilitar a leitura do mesmo. [SoftVis3D](http://softvis3d.com/#/) é uma destas ferramentas. Tarefa:  
   
 **(a) veja exemplos de uso desta ferramenta;**  
+[Safepic-Frontend fileupload](http://softvis3d.com/sonar/project/extension/softvis3d/overview_page?id=safepic%3Asafepic-frontend%3Afileupload)  
+[Guava Maven Parent](http://softvis3d.com/sonar/project/extension/softvis3d/overview_page?id=com.google.guava%3Aguava-parent)  
   
 **(b) para os exemplos observados identifique quais são as informações relevantes que a ferramenta auxilia a obtenção;**  
   
