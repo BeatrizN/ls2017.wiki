@@ -15,5 +15,7 @@ A forma como a ferramenta apresenta o resultado das análises do software, facil
   
 **Atividades supervisionadas: instale a ferramenta e faça uso sobre um software de sua escolha. Registre o resultado no seu repositório na wiki softvis3d.**  
   
-![imagem](https://github.com/BeatrizN/ls2017/blob/master/softvis/softVis3d.PNG)  
-![imagem](https://github.com/BeatrizN/ls2017/blob/master/softvis/softvis3d.PNG)  
+![imagem](https://github.com/BeatrizN/ls2017/blob/master/softvis/softVis3d1.PNG)  
+![imagem](https://github.com/BeatrizN/ls2017/blob/master/softvis/softVis3d2.PNG)  
+![imagem](https://github.com/BeatrizN/ls2017/blob/master/softvis/softVis3d3.PNG)  
+![imagem](https://github.com/BeatrizN/ls2017/blob/master/softvis/softVis3d4.PNG)  
