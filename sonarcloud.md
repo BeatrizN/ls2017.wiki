@@ -6,6 +6,7 @@ Dando continuidade ao plano da disciplina, a atividade do encontro de hoje visa 
 65729 Linhas de código.  
   
 **Quantos “bugs” conhecidos?**  
+0  
   
 **Há “code smells”?**  
 Sim. Code Smells = 184  
